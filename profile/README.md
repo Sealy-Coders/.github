@@ -1,9 +1,5 @@
 # Sealy Coders
 
-Zespół studencki biorący udział w hackathonach programistycznych. Poniższe projekty powstały podczas **HackNation 2026**.
-
----
-
 ## Zespół
 
 | Imię i nazwisko | GitHub | LinkedIn |
